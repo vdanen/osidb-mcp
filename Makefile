@@ -15,7 +15,7 @@ help:
 	@echo "  make install   # pip install -e \".[dev]\" (same idea as CI)"
 	@echo "  make dev       # install dev dependencies with uv (also: make sync)"
 	@echo "  make test      # pytest (unit/offline tests under tests/ only)"
-	@echo "  make livetest  # optional integration tests vs real OSIDB (-vv -s count lines; see live_tests/README.md)"
+	@echo "  make livetest  # optional integration tests vs real OSIDB (-vv -s; see tests/live/README.md)"
 	@echo "  make test-uv   # $(UV) run pytest (tests/ only)"
 	@echo "  make audit     # pip-audit (current environment)"
 	@echo "  make check     # test + audit"
@@ -39,7 +39,7 @@ test:
 	$(PYTHON) -m pytest tests $(PYTEST_ARGS)
 
 livetest:
-	$(PYTHON) -m pytest live_tests -vv -s $(PYTEST_ARGS)
+	$(PYTHON) -m pytest tests/test_live_osidb.py -m live_osidb -vv -s $(PYTEST_ARGS)
 
 test-uv:
 	$(UV) run pytest tests $(PYTEST_ARGS)

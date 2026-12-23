@@ -51,6 +51,7 @@ include = ["src/osidb_mcp", "README.md", "LICENSE", "CHANGELOG.md", "SECURITY.md
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+addopts = "-m 'not live_osidb'"
 markers = [
-  "live_osidb: optional integration tests against a real OSIDB (under live_tests/)",
+  "live_osidb: optional integration tests against a real OSIDB (run with make livetest)",
 ]

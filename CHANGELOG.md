@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2
+
+- Dependency updates for security fixes
+
 ## 0.4.1
 
 - enable PyPI Trusted Publishing
@@ -40,7 +44,7 @@
 - **Security documentation:** add [SECURITY.md](SECURITY.md) — threat model, OWASP-oriented checklist, dual-MCP recommendation for future read/write servers.
 - **Docs:** README / TOOLS.md updated for new tools and `readonly`-only access mode.
 - **Tests:** config/access-mode regression test for rejected `readwrite`.
-- **Live test harness:** optional `live_tests/` + `make livetest` (`pytest -vv -s`); CVE-2014-0160 fixtures; stderr count inventory + optional `OSIDB_LIVE_MIN_*` floors; credential patterns gitignored; documented in `live_tests/README.md`.
+- **Live test harness:** optional `tests/test_live_osidb.py` + `make livetest` (`pytest -vv -s`); CVE-2014-0160 fixture; optional `OSIDB_LIVE_MIN_*` floors; credential patterns gitignored; documented in `tests/live/README.md`.
 
 ## 0.1.4
 

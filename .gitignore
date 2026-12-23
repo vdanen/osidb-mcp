@@ -8,13 +8,13 @@ dist/
 *.egg-info/
 .claude
 
-# Live OSIDB integration credentials (see live_tests/README.md)
+# Live OSIDB integration credentials (see tests/live/README.md)
 .env
 .env.live
 .env.live.*
 *.live.env
-live_tests/.env
-live_tests/.env.*
+tests/live/.env
+tests/live/.env.*
 
 # Brew
 Formula/osidb-mcp.rb

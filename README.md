@@ -220,7 +220,7 @@ With [Makefile](Makefile): `make dev` (or `make sync`) installs dev dependencies
 
 For PyPI Trusted Publishing setup and the shared `make version VERSION=x.y.z` / `make brew` release workflow, see [RELEASING.md](RELEASING.md).
 
-**Live integration tests:** `make livetest` runs [`live_tests/`](live_tests/) with **`pytest -vv -s`** (verbose + uncaptured stderr) when `OSIDB_LIVE_TEST=1` and normal `OSIDB_*` credentials are set. Default assertions use **`CVE-2014-0160`**; optional **`OSIDB_LIVE_MIN_*`** env vars enforce minimum totals for your instance. Setup, count output, and `.gitignore` patterns for secrets are documented in **[live_tests/README.md](live_tests/README.md)**. Default **`make test`** / **`pytest`** only run **`tests/`** (offline).
+**Live integration tests:** `make livetest` runs [`tests/test_live_osidb.py`](tests/test_live_osidb.py) with **`pytest -vv -s`** (verbose + uncaptured stderr) against the configured OSIDB instance. Default assertions use **`CVE-2014-0160`**; optional **`OSIDB_LIVE_MIN_*`** env vars enforce minimum totals for your instance. Setup and count output are documented in **[tests/live/README.md](tests/live/README.md)**. Default **`make test`** / **`pytest`** only run offline tests; pytest excludes the `live_osidb` marker by default.
 
 On **Debian/Ubuntu** (including local containers), install **`libkrb5-dev`** before `pip install` so the **`gssapi`** dependency can find `krb5-config` (Kerberos stack used with `osidb-bindings`).
 
