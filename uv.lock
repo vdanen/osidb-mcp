@@ -984,7 +984,7 @@ wheels = [
 
 [[package]]
 name = "osidb-bindings"
-version = "5.20.0"
+version = "5.23.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -993,9 +993,9 @@ dependencies = [
     { name = "requests" },
     { name = "requests-gssapi" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/24/6b/a82dbb20da070f24bce95692b7381d52b51b7010cb66821181ece04eff1f/osidb_bindings-5.20.0.tar.gz", hash = "sha256:ea6cc95966384fd92866bb09f0f7034f2cc4582c03b0a9138db18346653c641b", size = 396305, upload-time = "2026-10-20T13:39:33.092Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/dd/ac824fb9846dbfecef5eb3fa8fc3f05de7af52f46ea7005ca43314b63d88/osidb_bindings-5.23.0.tar.gz", hash = "sha256:2363124de9f881ccf101e293c81643e37602d3ac0d90085bd1b6b3db637538cb", size = 401360, upload-time = "2026-11-09T15:14:53.977Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d8/14/ec58649ad134a27b494b051e15811012ab31018f0dfecd7254af99cecd4b/osidb_bindings-5.20.0-py3-none-any.whl", hash = "sha256:540036900f553351ca9109336d6d7ef4797bae2fd41bc3d6b3f400a00f18418b", size = 1037824, upload-time = "2026-10-20T13:39:31.291Z" },
+    { url = "https://files.pythonhosted.org/packages/22/5a/d9dcb636c4277ee6f6b1329edae0246e456c5656dddae9fe85c1a5e611ce/osidb_bindings-5.23.0-py3-none-any.whl", hash = "sha256:a9e95b0fdf8e415fa643011233170bcf4b64d664826d08528f00cc544d3cef81", size = 1044305, upload-time = "2026-11-09T15:14:52.637Z" },
 ]
 
 [[package]]
@@ -1021,7 +1021,7 @@ dotenv = [
 [package.metadata]
 requires-dist = [
     { name = "mcp", specifier = ">=1.0,<2" },
-    { name = "osidb-bindings", specifier = ">=5.20.0,<6" },
+    { name = "osidb-bindings", specifier = "==5.23.0" },
     { name = "pip-audit", marker = "extra == 'dev'", specifier = ">=2.7" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "python-dotenv", marker = "extra == 'dev'", specifier = ">=1.0" },
